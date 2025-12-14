@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио Матвея</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="menu-item" href="#main">Главная</a>
+            <a class="menu-item" href="#about">Обо мне</a>
+            <a class="menu-item" href="#skills">Навыки</a>
+            <a class="menu-item" href="#contact">Контакты</a>
+        </nav>
+        <div class="mobile-block">
+            <h1>Сайт Матвея</h1>
+            <img class="menu-icon" src="images/menu.svg" alt="Menu Icon" onclick="openSideBar()" />
+        </div>
+    </header>
+
+    <main>
+        <div id="side-bar">
+            <img class="menu-close" src="images/close.svg" alt="Menu Close" onclick="closeSideBar()" />
+            <div class="menu-items">
+                <a class="menu-item" href="#main">Главная</a>
+                <a class="menu-item" href="#about">Обо мне</a>
+                <a class="menu-item" href="#skills">Навыки</a>
+                <a class="menu-item" href="#contact">Контакты</a>
+            </div>
+        </div>
+
+        <section id="main">
+            <div class="main-text">
+                <h1 class="header">Портфолио Матвея</h1>
+                <p class="text">
+                    Привет! Меня зовут Матвей — я начинающий разработчик. Учусь программированию уже 3 года, в основном занимаюсь фронтенд-разработкой. Люблю создавать красивые и функциональные интерфейсы. Постоянно учусь новому и стремлюсь к развитию в IT-сфере.
+                </p>
+                <div class="skills-tags">
+                    <span class="tag">HTML/CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Frontend</span>
+                    <span class="tag">Python</span>
+                </div>
+            </div>
+            <img class="avatar" src=images/as.jpg alt="Фото Матвея" />
+        </section>
+
+        <section id="about">
+            <div class="about-content">
+                <h1>Обо мне</h1>
+                <div class="about-wrapper">
+                    <img class="avatar about-avatar" src="images/my image.jpg" alt="Фото Матвея" />
+                    <div class="about-text">
+                        <p class="about-paragraph">
+                            Меня зовут Матвей, я учусь в лицее 1533 и активно изучаю программирование. За полгода погрузился в мир веб-разработки и открыл для себя много интересного.
+                        </p>
+                        <p class="about-paragraph">
+                            Мне нравится фронтенд-разработка — создавать интерфейсы, которые не только хорошо выглядят, но и удобны в использовании. Параллельно изучаю Python и C# на базовом уровне, чтобы расширять свои возможности.
+                        </p>
+                        <p class="about-paragraph">
+                            В свободное время занимаюсь спортом, читаю IT-литературу и пробую применять новые знания на практике.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h1>Мои навыки</h1>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Frontend</h3>
+                    <p>
+                        Изучаю HTML, CSS и JavaScript. Умею создавать адаптивные веб-страницы, понимаю основы асинхронного программирования.
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>
+                        Базовые знания Python: синтаксис, структуры данных, функции. Писал небольшие скрипты, консольные приложения и начальные версие Backend с контактом с БД.
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>C#</h3>
+                    <p>
+                        Начальный уровень C#. Знаком с основами языка, ООП, пробовал создавать простые приложения.
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🚀</div>
+                    <h3>Развитие</h3>
+                    <p>
+                        Постоянно учусь новому. Изучаю современные технологии, слежу за трендами в разработке, практикуюсь на pet-проектах.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h1>Свяжитесь со мной</h1>
+            <p class="contact-description">
+                Хотите обсудить проект или просто пообщаться о программировании? Заполните форму ниже, и я обязательно отвечу!
+            </p>
+            <form id="contact-form">
+                <label for="name">Ваше имя</label>
+                <input id="name" class="input" name="name" type="text" placeholder="Введите ваше имя" required />
+
+                <label for="age">Ваш возраст</label>
+                <input id="age" name="age" type="number" placeholder="Введите ваш возраст" min="1" max="99" required />
+
+                <label for="email">Ваш e-mail</label>
+                <input id="email" name="email" type="email" placeholder="example@mail.ru" required />
+
+                <label for="message">Ваше сообщение</label>
+                <textarea id="message" name="message" placeholder="Напишите ваше сообщение..." rows="5" required></textarea>
+            </form>
+            <button id="button" class="form-btn" onclick="sendForm()">
+                Отправить сообщение
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="tel:+79671257020">📞 +7 (967) 125-70-20</a>
+                <a href="mailto:luckinmatvej2@gmail.com">✉️ luckinmatvej2@gmail.com</a>
+            </div>
+            <p class="footer-text">© 2024 Матвей. Все права защищены.</p>
+            <div class="social-links">
+                <span>Свяжитесь со мной:</span>
+                <a href="tel:+79671257020" class="social-link">Телефон</a>
+                <a href="mailto:luckinmatvej2@gmail.com" class="social-link">Email</a>
+                <a href="#" class="social-link">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
